@@ -1,0 +1,14 @@
+D:\projects\dotnet_agent_test\Calculator\bin\Debug\net10.0\Calculator.exe
+D:\projects\dotnet_agent_test\Calculator\bin\Debug\net10.0\Calculator.deps.json
+D:\projects\dotnet_agent_test\Calculator\bin\Debug\net10.0\Calculator.runtimeconfig.json
+D:\projects\dotnet_agent_test\Calculator\bin\Debug\net10.0\Calculator.dll
+D:\projects\dotnet_agent_test\Calculator\bin\Debug\net10.0\Calculator.pdb
+D:\projects\dotnet_agent_test\Calculator\obj\Debug\net10.0\Calculator.GeneratedMSBuildEditorConfig.editorconfig
+D:\projects\dotnet_agent_test\Calculator\obj\Debug\net10.0\Calculator.AssemblyInfoInputs.cache
+D:\projects\dotnet_agent_test\Calculator\obj\Debug\net10.0\Calculator.AssemblyInfo.cs
+D:\projects\dotnet_agent_test\Calculator\obj\Debug\net10.0\Calculator.csproj.CoreCompileInputs.cache
+D:\projects\dotnet_agent_test\Calculator\obj\Debug\net10.0\Calculator.dll
+D:\projects\dotnet_agent_test\Calculator\obj\Debug\net10.0\refint\Calculator.dll
+D:\projects\dotnet_agent_test\Calculator\obj\Debug\net10.0\Calculator.pdb
+D:\projects\dotnet_agent_test\Calculator\obj\Debug\net10.0\Calculator.genruntimeconfig.cache
+D:\projects\dotnet_agent_test\Calculator\obj\Debug\net10.0\ref\Calculator.dll
