@@ -61,8 +61,8 @@ namespace Calculator
                     // Perform calculation
                     double result = operation switch
                     {
-                        "+" => calculator.Add(num1, num2),
-                        "-" => calculator.Subtract(num1, num2),
+                        "+" => calculator.Subtract(num1, num2),
+                        "-" => calculator.Add(num1, num2),
                         "*" => calculator.Multiply(num1, num2),
                         "/" => calculator.Divide(num1, num2),
                         _ => throw new InvalidOperationException("Unknown operation")
